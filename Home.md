@@ -23,7 +23,7 @@ Our mission is to make premium supplements accessible, easy to purchase, and bac
 
 ## 🔗 Useful Links
 
-- [1st Deliverable](#)  
+- [1st Deliverable](https://docs.google.com/document/d/1z1t7Ov3A0Gk1lr4hJ4XqcCVsbgVMhgtoG3GnEdCKy04/edit?usp=sharing)  
 - [Development Style Guide](#)  
 - [Development Rules](#)  
 
