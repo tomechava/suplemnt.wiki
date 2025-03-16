@@ -1,6 +1,6 @@
-# SUPLMNT - eCommerce Webpage for Supplements
+# SUPLEMNT - eCommerce Webpage for Supplements
 
-Welcome to **SUPLMNT**, an innovative eCommerce platform focused on providing high-quality supplements to help you reach your fitness and health goals.  
+Welcome to **SUPLEMNT**, an innovative eCommerce platform focused on providing high-quality supplements to help you reach your fitness and health goals.  
 Our mission is to make premium supplements accessible, easy to purchase, and backed by expert recommendations.  
 
 ---
@@ -29,4 +29,4 @@ Our mission is to make premium supplements accessible, easy to purchase, and bac
 
 ---
 
-> 🚀 **SUPLMNT** - Fuel your performance, elevate your life.  
+> 🚀 **SUPLEMNT** - Fuel your performance, elevate your life.  
