@@ -10,7 +10,7 @@ Our mission is to make premium supplements accessible, easy to purchase, and bac
 - Sell a curated collection of **nutritional and sports supplements**.
 - Provide detailed **product descriptions and benefits** to guide customer choices.
 - Offer a seamless **shopping cart, checkout, and user account system**.
-- Ensure **secure transactions** and **fast delivery** of our products.  
+- Ensure **secure transactions** and **fast delivery** of our products. 
 
 ---
 
@@ -23,9 +23,9 @@ Our mission is to make premium supplements accessible, easy to purchase, and bac
 
 ## 🔗 Useful Links
 
-- [Live Demo](#)  
-- [GitHub Repository](#)  
-- [Documentation](#)  
+- [1st Deliverable](#)  
+- [Development Style Guide](#)  
+- [Development Rules](#)  
 
 ---
 
